@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Coffee Shop Landing Page</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Header with logo, navigation, and mobile toggle -->
+    <header role="banner" class="site-header">
+        <div class="logo" aria-label="Coffee Shop Logo">
+            <!-- Placeholder for logo -->
+            <img src="logo.png" alt="Coffee Shop Logo" width="120" height="auto" />
+        </div>
+        <button id="nav-toggle" aria-controls="primary-navigation" aria-expanded="false" aria-label="Toggle navigation menu">
+            &#9776;
+        </button>
+        <nav id="primary-navigation" class="site-nav" aria-label="Primary navigation">
+            <ul>
+                <li><a href="#hero" data-scroll>Home</a></li>
+                <li><a href="#about" data-scroll>About</a></li>
+                <li><a href="#menu" data-scroll>Menu</a></li>
+                <li><a href="#contact" data-scroll>Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero-section" aria-labelledby="hero-heading">
+        <div class="hero-content">
+            <h1 id="hero-heading">Your Daily Brew Awaits</h1>
+            <p class="tagline">Freshly roasted, expertly brewed.</p>
+            <a href="#menu" class="btn btn-primary" role="button">Explore Our Menu</a>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about-section" aria-labelledby="about-heading">
+        <h2 id="about-heading">About Us</h2>
+        <p>Welcome to our cozy coffee shop, where every cup tells a story. We source the finest beans and craft each drink with passion and precision.</p>
+        <figure class="about-image">
+            <img src="about.jpg" alt="Interior of the coffee shop" />
+            <figcaption>Our welcoming space.</figcaption>
+        </figure>
+    </section>
+
+    <!-- Menu Section -->
+    <section id="menu" class="menu-section" aria-labelledby="menu-heading">
+        <h2 id="menu-heading">Our Menu</h2>
+        <div class="menu-grid">
+            <!-- Menu Item 1 -->
+            <article class="menu-item" aria-label="Espresso">
+                <img src="espresso.jpg" alt="A shot of espresso" />
+                <h3>Espresso</h3>
+                <p>Rich, bold, and perfectly balanced.</p>
+            </article>
+            <!-- Menu Item 2 -->
+            <article class="menu-item" aria-label="Cappuccino">
+                <img src="cappuccino.jpg" alt="Cappuccino with frothy milk" />
+                <h3>Cappuccino</h3>
+                <p>Espresso topped with steamed milk and a velvety foam.</p>
+            </article>
+            <!-- Menu Item 3 -->
+            <article class="menu-item" aria-label="Cold Brew">
+                <img src="coldbrew.jpg" alt="Cold brew coffee served over ice" />
+                <h3>Cold Brew</h3>
+                <p>Slow‑steeped for a smooth, refreshing taste.</p>
+            </article>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section" aria-labelledby="contact-heading">
+        <h2 id="contact-heading">Contact Us</h2>
+        <div class="contact-details">
+            <p><strong>Address:</strong> 123 Brew Lane, Coffee Town, CA 90210</p>
+            <p><strong>Phone:</strong> <a href="tel:+1234567890">+1 (234) 567‑890</a></p>
+            <p><strong>Email:</strong> <a href="mailto:info@coffeeshop.com">info@coffeeshop.com</a></p>
+        </div>
+        <div id="map" class="map-placeholder" aria-label="Map showing coffee shop location">
+            <!-- Google Map iframe placeholder -->
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3153.0191234567890!2d-122.4194!3d37.7749!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8085809c12345678%3A0xabcdef1234567890!2sCoffee%20Shop!5e0!3m2!1sen!2sus!4v1600000000000" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+        </div>
+        <form class="contact-form" action="#" method="post" aria-label="Contact form">
+            <label for="name">Name</label>
+            <input type="text" id="name" name="name" required />
+
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" required />
+
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" required></textarea>
+
+            <button type="submit" class="btn btn-primary">Send Message</button>
+        </form>
+    </section>
+
+    <!-- Footer -->
+    <footer role="contentinfo" class="site-footer">
+        <p>&copy; <span id="current-year"></span> Coffee Shop. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js" defer></script>
+</body>
+</html>
